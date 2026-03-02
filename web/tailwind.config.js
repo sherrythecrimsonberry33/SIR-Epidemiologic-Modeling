@@ -4,27 +4,35 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        sans: [
-          '-apple-system',
-          'BlinkMacSystemFont',
-          '"SF Pro Display"',
-          '"SF Pro Text"',
-          '"Helvetica Neue"',
-          'Arial',
-          'sans-serif',
-        ],
+        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+        serif: ['"DM Serif Display"', 'Georgia', 'serif'],
+        mono: ['"DM Mono"', '"Fira Code"', 'monospace'],
       },
       colors: {
+        dark: '#080810',
+        paper: '#FAFAF7',
+        ink: {
+          DEFAULT: '#0E0E1A',
+          2: '#52526B',
+          3: '#A0A0B8',
+        },
+        accent: {
+          DEFAULT: '#2451E8',
+          light: '#EEF2FF',
+          dark: '#1A3CBF',
+        },
         sir: {
-          s: '#3b82f6',
-          i: '#f97316',
-          r: '#22c55e',
-          forecast: '#ea580c',
-          sir_line: '#94a3b8',
+          s: '#2563EB',
+          i: '#DC2626',
+          r: '#059669',
+          line: '#94A3B8',
+          forecast: '#EA580C',
         },
       },
-      backdropBlur: {
-        xs: '2px',
+      letterSpacing: {
+        tighter: '-0.03em',
+        tight: '-0.02em',
+        widest: '0.18em',
       },
     },
   },
