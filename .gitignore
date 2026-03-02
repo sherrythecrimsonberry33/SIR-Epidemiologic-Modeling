@@ -1,3 +1,11 @@
 
 node_modules
 __pycache__
+compact.csv
+
+# Model checkpoints
+*.pt
+
+# Build output — Netlify builds this automatically
+web/dist
+web/.vite
